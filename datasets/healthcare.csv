@@ -1,0 +1,16 @@
+district,state,hospitals,beds,doctors,healthcare_index,_source_note
+Bangalore Urban,Karnataka,19,3224,1024,70.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,73,578,1404,77.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,103,6932,1230,71.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,72,6303,1554,55.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,98,1019,765,68.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,14,498,784,54.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,95,2921,220,80.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,81,5632,1492,60.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,44,362,1002,77.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,92,3325,955,64.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,32,5703,1583,52.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,106,3415,539,62.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,5,7623,1260,68.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,13,7054,604,87.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,40,7269,279,66.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.

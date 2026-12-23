@@ -1,0 +1,16 @@
+record_id,date,week,state,district,disease,suspected_cases,confirmed_cases,deaths,recovered_cases,previous_week_cases,previous_month_cases,temperature,humidity,rainfall,aqi,water_quality,flood_status,population,population_density,urban_rural,hospital_count,hospital_beds,healthcare_centers,ndvi,historical_outbreaks,outbreak_count,risk
+1,2026-01-01,1,Karnataka,Bengaluru Urban,Dengue,45,18,0,12,20,15,28.5,72.0,12.5,85.0,68.0,No,12000000,4500.0,Urban,120,8500,320,0.35,8,2,High
+2,2026-01-01,1,Karnataka,Mysuru,Malaria,32,10,0,8,14,12,26.8,78.5,18.2,65.0,72.0,No,3500000,890.0,Urban,45,2200,85,0.55,3,1,Medium
+3,2026-01-01,1,Karnataka,Udupi,Chikungunya,28,9,0,7,11,9,27.5,85.0,35.0,55.0,78.0,No,1200000,580.0,Rural,25,900,45,0.72,2,0,Medium
+4,2026-01-08,2,Karnataka,Bengaluru Urban,Dengue,52,21,0,15,22,18,29.0,70.0,8.0,90.0,65.0,No,12000000,4500.0,Urban,120,8500,320,0.33,9,3,High
+5,2026-01-08,2,Karnataka,Mysuru,Malaria,38,12,0,10,16,14,27.2,75.0,22.0,60.0,70.0,No,3500000,890.0,Urban,45,2200,85,0.52,4,1,Medium
+6,2026-01-08,2,Karnataka,Udupi,Chikungunya,35,11,0,9,13,11,28.0,82.0,40.0,50.0,75.0,No,1200000,580.0,Rural,25,900,45,0.70,3,1,Medium
+7,2026-01-15,3,Karnataka,Bengaluru Urban,Dengue,48,19,0,13,21,17,30.5,68.0,5.0,95.0,62.0,No,12000000,4500.0,Urban,120,8500,320,0.30,10,3,High
+8,2026-01-15,3,Karnataka,Mysuru,Malaria,30,9,0,7,12,10,28.0,72.0,15.0,58.0,68.0,No,3500000,890.0,Urban,45,2200,85,0.50,3,0,Medium
+9,2026-01-15,3,Karnataka,Udupi,Chikungunya,31,10,0,8,12,10,29.5,80.0,42.0,48.0,76.0,No,1200000,580.0,Rural,25,900,45,0.68,2,0,Medium
+10,2026-01-22,4,Karnataka,Bengaluru Urban,Dengue,55,22,0,16,24,20,31.0,65.0,3.0,98.0,60.0,No,12000000,4500.0,Urban,120,8500,320,0.28,11,4,High
+11,2026-01-22,4,Karnataka,Mysuru,Malaria,35,11,0,9,14,12,28.5,70.0,12.0,55.0,66.0,No,3500000,890.0,Urban,45,2200,85,0.48,4,1,Medium
+12,2026-01-22,4,Karnataka,Udupi,Chikungunya,38,12,0,10,15,12,30.0,78.0,45.0,45.0,74.0,Yes,1200000,580.0,Rural,25,900,45,0.65,3,1,Medium
+13,2026-01-29,5,Karnataka,Bengaluru Urban,Dengue,60,25,0,18,26,22,32.5,62.0,2.0,102.0,58.0,No,12000000,4500.0,Urban,120,8500,320,0.25,12,5,High
+14,2026-01-29,5,Karnataka,Mysuru,Malaria,28,8,0,6,10,9,29.0,68.0,10.0,52.0,64.0,No,3500000,890.0,Urban,45,2200,85,0.45,3,0,Low
+15,2026-01-29,5,Karnataka,Udupi,Chikungunya,40,13,0,11,16,13,31.0,75.0,38.0,42.0,72.0,Yes,1200000,580.0,Rural,25,900,45,0.62,4,2,High

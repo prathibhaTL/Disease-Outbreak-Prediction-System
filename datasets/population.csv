@@ -1,0 +1,16 @@
+district,state,population,area_sq_km,urbanization_rate,_source_note
+Bangalore Urban,Karnataka,105154,166.2,0.56,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,486132,123.0,0.86,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,123370,202.1,0.74,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,327440,479.7,0.57,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,472838,467.0,0.77,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,58757,408.8,0.89,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,285738,138.7,0.42,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,430427,89.3,0.66,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,141540,185.6,0.94,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,174481,357.6,0.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,179704,116.0,0.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,254128,179.5,0.44,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,492629,340.8,0.64,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,101387,460.6,0.52,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,405833,457.4,0.43,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.

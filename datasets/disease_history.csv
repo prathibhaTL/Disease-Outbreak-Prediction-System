@@ -1,0 +1,271 @@
+district,state,date,disease_name,cases,deaths,recovered,_source_note
+Bangalore Urban,Karnataka,2023-01-15,Typhoid,108,4,102,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-01-15,Influenza,130,1,125,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-01-15,Influenza,128,1,125,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-01-15,Typhoid,33,0,30,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-01-15,Dengue,50,2,48,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-01-15,COVID-19,87,0,86,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-01-15,Leptospirosis,67,1,64,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-01-15,COVID-19,22,0,22,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-01-15,Typhoid,68,1,66,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-01-15,Cholera,32,0,31,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-01-15,COVID-19,76,1,76,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-01-15,Dengue,42,1,42,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-01-15,Influenza,22,0,21,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-01-15,Dengue,70,1,69,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-01-15,Malaria,76,2,70,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-02-15,Dengue,135,0,129,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-02-15,COVID-19,71,2,66,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-02-15,Leptospirosis,122,2,118,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-02-15,Leptospirosis,68,2,65,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-02-15,Typhoid,59,2,58,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-02-15,Cholera,183,9,171,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-02-15,Leptospirosis,91,3,88,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-02-15,Cholera,116,4,114,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-02-15,Leptospirosis,131,6,125,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-02-15,Cholera,58,1,53,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-02-15,Cholera,62,2,59,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-02-15,Leptospirosis,33,0,32,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-02-15,Typhoid,30,0,28,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-02-15,Influenza,84,0,84,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-02-15,Leptospirosis,58,2,57,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-03-15,Leptospirosis,111,0,110,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-03-15,Malaria,31,1,31,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-03-15,Cholera,82,3,81,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-03-15,COVID-19,21,0,20,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-03-15,Leptospirosis,162,6,147,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-03-15,Influenza,362,4,331,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-03-15,Leptospirosis,119,1,114,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-03-15,Cholera,56,2,55,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-03-15,Cholera,271,7,250,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-03-15,Dengue,95,3,92,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-03-15,Influenza,95,0,94,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-03-15,Dengue,127,3,116,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-03-15,Cholera,53,0,49,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-03-15,Influenza,70,2,70,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-03-15,Leptospirosis,6,0,6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-04-15,COVID-19,120,0,113,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-04-15,COVID-19,59,1,57,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-04-15,Leptospirosis,97,0,90,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-04-15,Dengue,68,0,63,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-04-15,Typhoid,121,0,119,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-04-15,Cholera,154,2,150,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-04-15,Leptospirosis,47,0,46,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-04-15,Typhoid,299,7,275,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-04-15,Typhoid,24,0,24,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-04-15,Dengue,43,1,41,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-04-15,Cholera,61,1,60,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-04-15,Influenza,216,7,207,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-04-15,Typhoid,115,3,114,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-04-15,COVID-19,49,2,48,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-04-15,Malaria,29,0,27,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-05-15,Influenza,39,0,38,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-05-15,Malaria,48,1,47,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-05-15,Dengue,45,1,42,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-05-15,Cholera,40,0,40,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-05-15,Influenza,73,1,67,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-05-15,Typhoid,104,1,94,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-05-15,COVID-19,45,0,43,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-05-15,COVID-19,138,3,138,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-05-15,Leptospirosis,16,0,16,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-05-15,Leptospirosis,99,0,90,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-05-15,COVID-19,16,0,16,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-05-15,COVID-19,136,5,130,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-05-15,Dengue,43,0,42,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-05-15,Influenza,81,0,77,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-05-15,Leptospirosis,48,0,48,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-06-15,Influenza,39,0,39,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-06-15,Influenza,139,4,135,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-06-15,Leptospirosis,275,10,271,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-06-15,Cholera,109,1,100,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-06-15,COVID-19,268,12,250,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-06-15,Typhoid,264,7,243,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-06-15,Cholera,389,5,366,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-06-15,Malaria,578,5,561,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-06-15,Dengue,50,0,48,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-06-15,Leptospirosis,309,3,286,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-06-15,COVID-19,224,3,202,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-06-15,Leptospirosis,126,1,115,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-06-15,Malaria,202,8,194,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-06-15,Leptospirosis,132,1,132,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-06-15,COVID-19,59,1,57,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-07-15,Dengue,52,2,52,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-07-15,Cholera,162,2,160,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-07-15,Leptospirosis,333,5,313,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-07-15,Dengue,361,2,360,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-07-15,Malaria,92,2,86,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-07-15,Leptospirosis,62,0,59,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-07-15,Cholera,328,8,304,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-07-15,Influenza,73,2,70,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-07-15,COVID-19,112,0,103,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-07-15,Dengue,63,0,62,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-07-15,COVID-19,145,3,132,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-07-15,COVID-19,174,5,172,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-07-15,Dengue,157,2,147,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-07-15,Dengue,176,4,175,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-07-15,Typhoid,148,6,148,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-08-15,Cholera,69,0,67,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-08-15,Leptospirosis,383,5,364,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-08-15,Malaria,259,0,244,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-08-15,COVID-19,233,1,215,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-08-15,Dengue,396,5,378,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-08-15,COVID-19,114,3,107,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-08-15,Dengue,248,12,230,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-08-15,Leptospirosis,191,3,179,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-08-15,Malaria,116,5,108,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-08-15,COVID-19,192,6,189,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-08-15,Cholera,50,0,48,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-08-15,COVID-19,324,2,307,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-08-15,COVID-19,113,1,111,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-08-15,Malaria,209,10,192,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-08-15,Influenza,223,9,219,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-09-15,Influenza,333,1,308,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-09-15,COVID-19,74,2,68,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-09-15,Influenza,225,7,217,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-09-15,Typhoid,222,5,207,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-09-15,Malaria,100,1,98,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-09-15,Malaria,143,4,130,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-09-15,Cholera,133,5,124,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-09-15,COVID-19,198,2,190,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-09-15,Leptospirosis,58,1,55,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-09-15,Leptospirosis,158,4,149,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-09-15,COVID-19,516,21,508,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-09-15,Cholera,155,3,146,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-09-15,Leptospirosis,312,11,304,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-09-15,Malaria,96,1,93,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-09-15,COVID-19,90,3,88,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-10-15,Typhoid,242,8,222,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-10-15,Leptospirosis,24,1,24,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-10-15,COVID-19,25,0,24,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-10-15,Malaria,28,0,27,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-10-15,Influenza,44,1,41,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-10-15,Cholera,90,3,85,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-10-15,Leptospirosis,89,2,86,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-10-15,Typhoid,288,1,265,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-10-15,Cholera,30,0,28,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-10-15,Typhoid,157,4,144,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-10-15,Influenza,216,3,200,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-10-15,Malaria,98,2,91,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-10-15,Dengue,72,0,67,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-10-15,Leptospirosis,91,1,89,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-10-15,Leptospirosis,119,5,115,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-11-15,Influenza,110,1,104,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-11-15,Cholera,30,0,30,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-11-15,Cholera,55,1,55,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-11-15,Malaria,12,0,12,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-11-15,Cholera,58,0,56,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-11-15,COVID-19,45,0,43,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-11-15,Malaria,225,10,214,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-11-15,Leptospirosis,81,0,75,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-11-15,Malaria,51,0,49,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-11-15,Cholera,65,2,60,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-11-15,Dengue,57,0,54,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-11-15,Leptospirosis,146,2,139,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-11-15,Typhoid,41,0,40,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-11-15,COVID-19,80,1,78,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-11-15,Influenza,121,1,110,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-12-15,COVID-19,15,0,15,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-12-15,Cholera,47,1,45,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-12-15,Malaria,237,4,220,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-12-15,Malaria,35,1,35,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-12-15,COVID-19,68,1,67,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-12-15,Cholera,89,1,84,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-12-15,Leptospirosis,55,2,50,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-12-15,Leptospirosis,192,1,192,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-12-15,Typhoid,76,2,70,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-12-15,Malaria,11,0,11,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-12-15,Influenza,165,3,151,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-12-15,Dengue,120,3,114,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-12-15,Leptospirosis,31,1,31,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-12-15,Influenza,147,1,137,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-12-15,Cholera,80,2,78,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2024-01-15,Malaria,88,4,82,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2024-01-15,Malaria,38,0,37,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2024-01-15,Malaria,10,0,10,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2024-01-15,Dengue,87,3,85,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2024-01-15,Leptospirosis,63,1,59,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2024-01-15,Cholera,53,0,51,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2024-01-15,Cholera,23,0,22,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2024-01-15,Malaria,114,2,113,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2024-01-15,Typhoid,10,0,10,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2024-01-15,Malaria,39,0,38,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2024-01-15,Cholera,183,4,176,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2024-01-15,Cholera,66,0,61,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2024-01-15,Leptospirosis,197,0,190,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2024-01-15,COVID-19,195,5,193,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2024-01-15,Leptospirosis,31,0,29,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2024-02-15,Leptospirosis,72,3,68,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2024-02-15,Cholera,57,0,54,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2024-02-15,Leptospirosis,158,6,150,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2024-02-15,Dengue,38,1,38,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2024-02-15,Typhoid,78,1,74,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2024-02-15,COVID-19,63,0,58,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2024-02-15,Dengue,57,1,54,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2024-02-15,Malaria,54,2,51,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2024-02-15,Typhoid,72,1,69,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2024-02-15,Typhoid,111,3,108,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2024-02-15,Dengue,127,4,121,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2024-02-15,Typhoid,58,2,54,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2024-02-15,Influenza,131,2,123,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2024-02-15,COVID-19,92,0,86,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2024-02-15,Typhoid,48,0,48,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2024-03-15,Influenza,96,0,90,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2024-03-15,Cholera,39,0,37,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2024-03-15,Influenza,109,4,103,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2024-03-15,Influenza,6,0,6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2024-03-15,Malaria,70,0,68,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2024-03-15,COVID-19,19,0,18,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2024-03-15,Dengue,79,2,79,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2024-03-15,Dengue,197,3,180,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2024-03-15,Dengue,90,4,87,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2024-03-15,COVID-19,58,0,54,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2024-03-15,Dengue,100,3,94,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2024-03-15,Leptospirosis,35,0,33,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2024-03-15,Typhoid,25,1,23,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2024-03-15,Dengue,54,2,54,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2024-03-15,Typhoid,49,0,46,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2024-04-15,Typhoid,79,1,78,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2024-04-15,Dengue,116,3,114,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2024-04-15,COVID-19,64,2,63,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2024-04-15,Leptospirosis,44,0,42,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2024-04-15,Malaria,101,4,94,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2024-04-15,Typhoid,186,2,168,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2024-04-15,Typhoid,81,0,80,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2024-04-15,Cholera,3,0,3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2024-04-15,Dengue,48,0,45,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2024-04-15,Dengue,127,0,126,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2024-04-15,Typhoid,20,0,19,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2024-04-15,Malaria,86,1,81,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2024-04-15,Influenza,27,1,27,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2024-04-15,Leptospirosis,213,9,212,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2024-04-15,COVID-19,71,3,65,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2024-05-15,Dengue,33,0,33,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2024-05-15,Cholera,64,1,62,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2024-05-15,Influenza,24,0,23,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2024-05-15,Leptospirosis,82,0,75,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2024-05-15,Malaria,49,1,47,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2024-05-15,Influenza,26,0,25,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2024-05-15,Influenza,39,1,38,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2024-05-15,Influenza,58,2,57,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2024-05-15,Dengue,117,5,107,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2024-05-15,Dengue,86,3,78,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2024-05-15,Influenza,5,0,5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2024-05-15,Cholera,220,6,210,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2024-05-15,Malaria,32,0,32,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2024-05-15,COVID-19,90,1,82,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2024-05-15,Influenza,75,2,71,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2024-06-15,COVID-19,25,1,25,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2024-06-15,Leptospirosis,137,4,125,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2024-06-15,Typhoid,222,10,211,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2024-06-15,Leptospirosis,128,2,128,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2024-06-15,Dengue,98,0,93,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2024-06-15,Typhoid,91,1,90,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2024-06-15,Typhoid,197,9,196,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2024-06-15,Malaria,469,21,445,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2024-06-15,COVID-19,124,4,116,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2024-06-15,Leptospirosis,176,5,173,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2024-06-15,Leptospirosis,220,9,216,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2024-06-15,Typhoid,559,15,555,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2024-06-15,COVID-19,174,2,172,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2024-06-15,Typhoid,67,0,64,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2024-06-15,Malaria,104,4,102,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.

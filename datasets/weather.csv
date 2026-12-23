@@ -1,0 +1,811 @@
+district,state,date,temperature,humidity,rainfall,wind_speed,_source_note
+Bangalore Urban,Karnataka,2020-01-15,22.9,73.9,35.8,18.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2020-01-15,16.1,97.0,21.1,20.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2020-01-15,21.9,74.4,1.1,23.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2020-01-15,22.2,90.4,18.5,7.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2020-01-15,23.1,57.7,13.5,16.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2020-01-15,21.4,70.2,27.6,22.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2020-01-15,20.7,63.4,6.8,3.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2020-01-15,23.2,84.4,5.8,24.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2020-01-15,20.5,70.9,6.9,6.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2020-01-15,21.7,75.5,13.2,17.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2020-01-15,24.2,90.8,16.3,9.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2020-01-15,20.0,89.6,16.8,8.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2020-01-15,24.6,61.0,5.3,2.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2020-01-15,22.9,83.6,59.9,20.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2020-01-15,20.6,79.5,5.4,4.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2020-02-15,19.4,75.3,22.6,19.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2020-02-15,22.5,78.8,15.7,9.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2020-02-15,21.0,73.8,9.3,11.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2020-02-15,18.2,65.1,0.7,8.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2020-02-15,22.4,83.5,32.0,20.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2020-02-15,23.9,72.5,2.0,5.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2020-02-15,20.9,58.9,25.7,12.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2020-02-15,20.6,76.5,2.8,18.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2020-02-15,24.0,71.4,3.0,16.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2020-02-15,16.9,58.8,7.6,24.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2020-02-15,23.2,85.1,30.7,24.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2020-02-15,20.9,85.8,16.0,8.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2020-02-15,19.1,93.8,2.1,6.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2020-02-15,23.3,79.9,6.2,21.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2020-02-15,22.2,85.9,17.6,16.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2020-03-15,32.8,82.9,1.9,11.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2020-03-15,28.7,76.2,14.6,5.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2020-03-15,32.4,80.3,12.1,23.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2020-03-15,26.8,69.9,24.6,2.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2020-03-15,23.6,75.7,21.0,3.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2020-03-15,34.0,76.1,24.2,15.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2020-03-15,21.6,66.5,11.3,14.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2020-03-15,26.2,55.9,23.8,22.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2020-03-15,27.5,78.8,2.5,17.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2020-03-15,27.8,86.3,1.9,4.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2020-03-15,26.5,64.9,4.3,14.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2020-03-15,34.4,90.7,5.4,9.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2020-03-15,30.8,67.5,32.0,7.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2020-03-15,26.0,62.1,2.8,12.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2020-03-15,24.2,93.3,21.3,22.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2020-04-15,27.6,77.3,16.4,19.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2020-04-15,26.8,71.1,1.4,19.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2020-04-15,28.5,95.3,15.7,4.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2020-04-15,33.2,61.6,1.7,15.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2020-04-15,24.7,68.3,6.7,24.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2020-04-15,28.0,61.2,0.1,7.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2020-04-15,28.3,84.1,1.6,13.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2020-04-15,25.5,80.0,4.4,20.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2020-04-15,30.7,86.8,5.4,4.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2020-04-15,29.5,72.1,9.7,13.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2020-04-15,29.6,96.1,15.7,23.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2020-04-15,27.3,78.9,19.5,4.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2020-04-15,28.3,73.0,30.4,15.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2020-04-15,25.4,89.6,6.0,20.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2020-04-15,28.9,59.7,27.9,20.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2020-05-15,21.6,77.8,37.1,22.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2020-05-15,34.6,72.7,7.5,11.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2020-05-15,27.7,92.3,40.0,7.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2020-05-15,24.1,87.1,25.7,4.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2020-05-15,24.5,80.6,1.1,21.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2020-05-15,25.0,61.2,46.3,5.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2020-05-15,26.9,61.6,7.6,2.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2020-05-15,27.2,62.5,3.3,15.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2020-05-15,31.0,71.9,13.0,13.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2020-05-15,28.0,91.6,1.1,6.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2020-05-15,36.4,65.7,4.9,11.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2020-05-15,25.7,71.1,23.5,4.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2020-05-15,31.6,57.2,40.2,4.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2020-05-15,30.8,93.8,33.9,20.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2020-05-15,28.8,82.6,16.5,5.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2020-06-15,31.2,77.1,79.1,12.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2020-06-15,31.3,82.5,72.2,5.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2020-06-15,26.7,72.9,9.0,10.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2020-06-15,34.6,69.1,45.9,17.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2020-06-15,31.0,95.8,32.5,13.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2020-06-15,35.5,78.0,229.9,17.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2020-06-15,34.5,77.9,11.8,8.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2020-06-15,35.0,63.7,18.9,21.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2020-06-15,32.2,81.4,7.7,18.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2020-06-15,34.2,95.2,14.5,24.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2020-06-15,30.4,80.5,78.4,20.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2020-06-15,29.0,65.9,219.2,4.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2020-06-15,32.9,79.3,46.9,12.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2020-06-15,32.9,87.8,182.1,13.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2020-06-15,25.8,95.0,9.2,4.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2020-07-15,36.4,83.3,18.3,19.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2020-07-15,34.4,69.3,75.9,19.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2020-07-15,32.8,70.7,53.1,5.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2020-07-15,33.2,95.3,192.1,10.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2020-07-15,36.4,78.8,347.8,19.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2020-07-15,34.5,71.2,87.6,18.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2020-07-15,34.5,60.1,86.6,16.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2020-07-15,26.0,80.3,210.0,2.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2020-07-15,35.9,90.5,181.9,12.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2020-07-15,29.6,68.0,27.3,20.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2020-07-15,27.8,97.9,79.6,8.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2020-07-15,33.4,59.6,142.1,4.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2020-07-15,32.7,56.2,25.6,5.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2020-07-15,32.6,63.5,310.9,17.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2020-07-15,31.2,55.2,13.6,15.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2020-08-15,28.1,65.3,111.8,3.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2020-08-15,34.2,94.9,177.4,18.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2020-08-15,36.0,56.7,65.9,4.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2020-08-15,31.7,87.0,172.4,21.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2020-08-15,30.2,86.6,23.0,8.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2020-08-15,34.4,97.1,38.0,3.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2020-08-15,28.9,56.8,341.8,18.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2020-08-15,34.8,58.9,58.4,24.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2020-08-15,30.0,88.7,271.0,15.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2020-08-15,33.1,95.7,32.3,15.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2020-08-15,35.2,82.9,91.7,5.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2020-08-15,31.6,72.4,20.7,4.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2020-08-15,32.2,67.0,30.5,11.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2020-08-15,33.0,82.3,93.8,11.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2020-08-15,27.2,80.3,64.0,2.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2020-09-15,31.1,75.4,6.1,15.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2020-09-15,33.0,85.2,123.2,17.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2020-09-15,33.9,88.9,25.1,11.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2020-09-15,32.0,70.5,82.9,18.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2020-09-15,32.3,94.6,34.4,14.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2020-09-15,29.7,68.5,94.3,13.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2020-09-15,33.8,58.1,124.8,3.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2020-09-15,31.1,69.4,29.9,9.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2020-09-15,26.5,55.6,176.5,21.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2020-09-15,36.1,61.6,181.7,4.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2020-09-15,23.1,96.2,34.5,17.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2020-09-15,27.3,71.7,141.2,2.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2020-09-15,34.4,77.6,26.3,5.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2020-09-15,34.7,97.5,113.2,21.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2020-09-15,36.0,61.1,44.9,11.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2020-10-15,30.4,87.5,17.6,12.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2020-10-15,24.9,62.8,20.6,3.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2020-10-15,21.3,67.6,4.5,15.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2020-10-15,18.8,58.6,9.0,21.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2020-10-15,26.7,82.9,37.1,19.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2020-10-15,26.6,70.8,10.0,9.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2020-10-15,27.2,75.8,22.8,21.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2020-10-15,25.7,94.1,19.6,21.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2020-10-15,22.3,76.4,6.9,4.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2020-10-15,25.8,94.4,2.4,6.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2020-10-15,28.7,63.2,0.8,23.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2020-10-15,27.6,68.2,7.5,2.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2020-10-15,26.8,85.2,12.1,24.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2020-10-15,30.0,75.5,10.6,22.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2020-10-15,18.8,96.4,8.1,21.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2020-11-15,28.1,86.5,10.5,14.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2020-11-15,26.7,96.7,63.0,8.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2020-11-15,31.5,87.2,11.1,4.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2020-11-15,22.2,88.4,15.6,24.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2020-11-15,26.7,97.1,7.2,20.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2020-11-15,29.8,78.9,17.6,23.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2020-11-15,28.3,56.6,26.5,3.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2020-11-15,22.9,84.0,9.1,19.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2020-11-15,23.6,86.8,13.9,3.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2020-11-15,24.2,81.7,16.8,2.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2020-11-15,26.8,84.1,1.5,11.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2020-11-15,24.8,83.9,2.5,21.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2020-11-15,30.8,91.7,10.0,15.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2020-11-15,25.1,66.8,20.9,6.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2020-11-15,27.7,69.7,9.2,20.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2020-12-15,28.2,67.7,14.0,5.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2020-12-15,23.8,97.9,26.5,15.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2020-12-15,22.5,94.4,8.8,5.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2020-12-15,27.0,57.9,3.0,2.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2020-12-15,19.4,82.3,5.8,11.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2020-12-15,16.9,87.3,21.5,8.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2020-12-15,21.8,65.1,12.8,22.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2020-12-15,20.4,86.9,9.1,17.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2020-12-15,19.9,65.4,5.3,5.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2020-12-15,29.1,79.1,3.2,20.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2020-12-15,24.5,75.5,11.6,22.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2020-12-15,20.7,63.0,9.5,4.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2020-12-15,20.6,96.1,9.9,12.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2020-12-15,24.9,96.3,1.0,2.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2020-12-15,15.0,57.8,5.2,13.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2021-01-15,25.3,57.2,6.7,10.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2021-01-15,25.1,85.0,7.2,8.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2021-01-15,21.3,72.9,0.0,4.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2021-01-15,18.9,55.1,7.2,13.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2021-01-15,17.3,73.5,27.4,21.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2021-01-15,21.7,68.9,9.5,13.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2021-01-15,19.2,64.8,43.1,23.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2021-01-15,18.6,74.8,10.4,5.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2021-01-15,23.6,60.9,23.5,2.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2021-01-15,24.3,56.3,2.5,16.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2021-01-15,25.0,79.5,37.8,21.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2021-01-15,22.3,91.7,11.0,5.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2021-01-15,20.9,91.8,10.3,23.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2021-01-15,19.0,80.9,7.3,20.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2021-01-15,24.6,89.4,15.2,7.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2021-02-15,23.9,68.7,3.3,2.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2021-02-15,16.6,55.8,3.8,18.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2021-02-15,27.0,86.8,6.0,22.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2021-02-15,26.1,60.4,3.9,17.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2021-02-15,23.2,76.8,21.5,2.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2021-02-15,21.8,97.7,2.8,4.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2021-02-15,22.7,92.9,17.2,16.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2021-02-15,21.5,57.2,21.5,8.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2021-02-15,23.2,91.0,0.6,15.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2021-02-15,25.2,92.6,1.2,16.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2021-02-15,18.7,72.0,17.6,18.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2021-02-15,25.3,87.6,21.4,11.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2021-02-15,22.7,55.5,17.6,14.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2021-02-15,20.5,59.0,16.8,11.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2021-02-15,22.7,61.4,21.6,6.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2021-03-15,32.3,91.9,14.0,6.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2021-03-15,21.7,86.5,23.2,10.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2021-03-15,27.6,86.9,10.3,20.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2021-03-15,32.7,59.5,32.5,21.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2021-03-15,25.3,59.3,10.4,19.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2021-03-15,27.0,97.1,2.8,18.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2021-03-15,27.7,72.0,13.1,16.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2021-03-15,30.6,72.6,9.4,23.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2021-03-15,26.5,63.5,2.5,11.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2021-03-15,28.0,62.0,1.7,9.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2021-03-15,30.0,65.5,3.7,19.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2021-03-15,28.3,67.0,1.0,6.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2021-03-15,26.8,75.1,14.2,3.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2021-03-15,25.0,96.3,85.1,13.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2021-03-15,22.1,65.9,9.4,19.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2021-04-15,27.9,93.8,11.9,3.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2021-04-15,28.9,68.1,5.5,4.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2021-04-15,22.9,81.5,19.6,5.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2021-04-15,28.1,61.9,3.9,15.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2021-04-15,25.4,67.7,13.2,11.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2021-04-15,28.3,88.2,6.4,23.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2021-04-15,34.2,93.5,2.2,8.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2021-04-15,24.8,62.7,11.2,12.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2021-04-15,26.1,85.5,4.6,22.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2021-04-15,25.1,77.8,11.2,7.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2021-04-15,27.0,95.4,38.2,19.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2021-04-15,27.5,76.1,4.9,14.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2021-04-15,27.3,60.7,0.5,23.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2021-04-15,31.5,96.0,2.5,14.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2021-04-15,24.5,65.9,1.2,4.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2021-05-15,28.6,68.8,8.8,12.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2021-05-15,28.9,77.9,0.3,24.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2021-05-15,29.1,86.9,18.2,5.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2021-05-15,29.4,69.7,1.8,9.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2021-05-15,26.5,81.8,6.7,20.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2021-05-15,32.9,94.7,16.5,16.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2021-05-15,27.9,97.7,16.5,3.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2021-05-15,30.8,60.5,3.2,16.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2021-05-15,28.7,94.6,7.3,18.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2021-05-15,31.3,83.4,13.7,12.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2021-05-15,29.4,69.7,4.5,17.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2021-05-15,29.1,56.7,10.8,22.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2021-05-15,27.1,83.4,2.3,23.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2021-05-15,33.4,86.8,12.9,14.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2021-05-15,30.3,76.9,36.9,11.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2021-06-15,31.8,69.7,25.4,12.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2021-06-15,32.0,58.9,63.9,17.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2021-06-15,34.3,55.8,40.8,6.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2021-06-15,30.5,92.0,27.1,17.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2021-06-15,32.2,66.8,29.6,8.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2021-06-15,33.0,94.1,44.3,14.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2021-06-15,25.7,96.0,79.1,7.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2021-06-15,32.0,68.8,85.9,11.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2021-06-15,30.5,56.0,29.4,22.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2021-06-15,35.0,74.1,234.7,21.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2021-06-15,29.1,78.4,5.4,16.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2021-06-15,29.7,65.5,178.8,23.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2021-06-15,29.1,97.1,136.4,19.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2021-06-15,32.3,75.7,57.8,7.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2021-06-15,32.4,67.4,67.1,15.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2021-07-15,31.5,64.4,246.7,21.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2021-07-15,30.1,55.3,39.7,20.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2021-07-15,36.3,60.9,84.4,4.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2021-07-15,31.3,97.9,37.2,5.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2021-07-15,36.0,81.6,53.9,24.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2021-07-15,32.7,60.9,115.5,8.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2021-07-15,32.3,83.5,13.2,21.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2021-07-15,34.0,73.2,33.4,13.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2021-07-15,34.4,83.1,150.8,4.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2021-07-15,33.5,97.0,31.3,12.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2021-07-15,33.8,57.2,18.3,10.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2021-07-15,34.1,90.8,94.8,11.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2021-07-15,34.5,87.2,236.6,13.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2021-07-15,31.3,61.2,243.1,4.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2021-07-15,30.9,78.0,13.3,3.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2021-08-15,32.0,73.8,139.8,2.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2021-08-15,31.2,90.4,17.4,5.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2021-08-15,25.7,90.4,57.8,20.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2021-08-15,36.1,72.0,109.3,7.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2021-08-15,32.1,76.7,116.2,12.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2021-08-15,25.0,64.4,22.2,19.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2021-08-15,34.1,58.7,19.1,6.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2021-08-15,35.1,72.1,81.2,17.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2021-08-15,34.1,71.9,83.8,24.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2021-08-15,24.6,63.3,13.7,17.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2021-08-15,31.2,86.6,69.6,14.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2021-08-15,39.4,85.6,5.3,3.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2021-08-15,28.6,75.9,15.7,11.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2021-08-15,31.7,90.5,34.9,10.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2021-08-15,33.1,77.4,23.1,15.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2021-09-15,29.6,57.8,0.3,6.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2021-09-15,31.1,82.8,42.7,22.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2021-09-15,36.6,75.5,273.1,3.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2021-09-15,37.8,80.2,24.8,17.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2021-09-15,36.5,59.3,14.1,11.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2021-09-15,33.3,60.8,91.5,9.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2021-09-15,29.9,57.4,36.1,8.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2021-09-15,34.7,63.8,336.5,23.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2021-09-15,24.0,59.6,47.8,16.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2021-09-15,28.4,91.7,85.7,20.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2021-09-15,33.2,97.9,22.9,11.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2021-09-15,34.2,95.8,80.0,20.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2021-09-15,30.4,97.1,27.9,13.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2021-09-15,25.1,71.4,101.6,15.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2021-09-15,32.1,68.8,27.4,4.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2021-10-15,29.8,80.3,10.6,11.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2021-10-15,29.1,82.2,9.2,23.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2021-10-15,25.5,69.2,21.0,15.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2021-10-15,23.6,83.3,38.6,9.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2021-10-15,28.3,71.3,4.9,5.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2021-10-15,29.0,71.7,5.7,14.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2021-10-15,25.9,66.1,9.1,23.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2021-10-15,28.0,83.8,2.8,23.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2021-10-15,24.9,94.7,11.8,2.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2021-10-15,24.2,84.3,23.1,2.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2021-10-15,29.6,91.6,6.4,12.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2021-10-15,26.2,88.8,4.3,22.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2021-10-15,32.0,79.3,7.1,5.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2021-10-15,24.8,76.4,8.0,24.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2021-10-15,21.3,91.8,16.6,15.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2021-11-15,26.2,71.1,11.7,20.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2021-11-15,28.3,79.3,8.2,10.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2021-11-15,25.0,60.1,14.7,21.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2021-11-15,27.2,68.1,6.0,2.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2021-11-15,27.1,74.9,21.1,5.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2021-11-15,24.3,71.2,13.9,2.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2021-11-15,28.9,77.5,5.1,5.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2021-11-15,28.2,69.8,2.1,23.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2021-11-15,26.8,89.8,29.8,3.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2021-11-15,28.0,92.5,25.2,11.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2021-11-15,27.3,56.5,40.5,24.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2021-11-15,32.9,56.7,14.7,8.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2021-11-15,25.7,56.9,40.7,21.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2021-11-15,27.1,90.9,4.6,14.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2021-11-15,24.5,79.4,13.9,12.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2021-12-15,24.7,96.7,2.1,6.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2021-12-15,23.1,96.5,2.7,21.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2021-12-15,24.9,90.7,37.4,4.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2021-12-15,23.1,78.5,7.8,22.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2021-12-15,26.4,85.3,55.8,12.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2021-12-15,21.5,70.5,16.0,4.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2021-12-15,18.7,88.5,30.5,23.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2021-12-15,26.4,56.5,2.8,6.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2021-12-15,27.6,64.4,5.8,23.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2021-12-15,17.8,65.2,0.5,5.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2021-12-15,20.5,63.4,9.1,23.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2021-12-15,24.0,81.9,8.4,20.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2021-12-15,28.7,92.2,7.2,10.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2021-12-15,19.4,64.7,13.0,23.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2021-12-15,22.1,88.1,17.4,6.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2022-01-15,26.2,83.1,59.4,12.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2022-01-15,24.8,86.0,1.3,23.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2022-01-15,19.2,59.6,34.7,13.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2022-01-15,21.7,73.8,39.8,13.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2022-01-15,20.0,57.9,43.9,7.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2022-01-15,21.6,57.2,30.6,12.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2022-01-15,21.1,75.4,1.9,20.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2022-01-15,21.7,88.6,13.5,16.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2022-01-15,28.9,82.1,17.8,17.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2022-01-15,24.9,96.3,7.5,11.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2022-01-15,25.0,76.7,25.9,12.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2022-01-15,17.7,87.0,1.0,6.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2022-01-15,22.0,87.1,54.8,8.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2022-01-15,28.3,96.1,3.5,6.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2022-01-15,23.3,77.8,6.1,19.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2022-02-15,24.3,62.5,5.4,13.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2022-02-15,23.0,66.8,6.6,4.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2022-02-15,20.1,85.3,3.9,13.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2022-02-15,23.0,87.2,22.3,12.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2022-02-15,20.3,65.4,16.5,6.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2022-02-15,21.4,71.9,9.3,19.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2022-02-15,28.0,66.7,3.6,12.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2022-02-15,24.7,70.9,5.5,19.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2022-02-15,19.9,76.4,8.5,21.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2022-02-15,18.2,81.4,33.4,22.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2022-02-15,20.7,74.8,2.4,2.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2022-02-15,15.6,76.3,7.4,15.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2022-02-15,24.9,91.0,3.3,7.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2022-02-15,24.2,91.5,21.3,9.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2022-02-15,22.7,66.5,17.2,23.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2022-03-15,22.7,79.0,1.7,5.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2022-03-15,23.3,57.5,55.2,11.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2022-03-15,23.9,84.3,2.1,6.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2022-03-15,30.4,66.4,9.9,5.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2022-03-15,25.6,90.0,7.8,8.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2022-03-15,24.5,66.4,7.4,11.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2022-03-15,28.1,88.4,13.9,10.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2022-03-15,23.6,64.2,0.1,15.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2022-03-15,21.4,56.7,1.4,13.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2022-03-15,29.7,58.8,12.8,19.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2022-03-15,21.0,63.1,13.9,11.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2022-03-15,23.8,92.1,13.6,17.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2022-03-15,29.1,72.7,11.1,23.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2022-03-15,32.7,86.4,26.7,4.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2022-03-15,31.8,63.6,6.0,12.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2022-04-15,29.5,89.2,29.6,20.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2022-04-15,28.9,66.8,5.3,5.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2022-04-15,26.0,72.3,4.3,21.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2022-04-15,29.0,56.5,1.2,16.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2022-04-15,30.3,64.1,12.0,7.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2022-04-15,29.1,92.3,31.8,16.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2022-04-15,28.4,60.5,12.1,23.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2022-04-15,22.7,74.0,12.6,14.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2022-04-15,23.6,90.3,29.3,8.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2022-04-15,29.9,65.2,9.4,13.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2022-04-15,31.5,72.0,69.4,23.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2022-04-15,31.8,86.7,22.3,14.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2022-04-15,23.3,89.2,93.3,23.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2022-04-15,35.2,70.1,6.4,12.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2022-04-15,31.6,59.0,0.8,22.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2022-05-15,28.8,88.9,13.4,24.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2022-05-15,28.4,68.0,49.3,9.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2022-05-15,31.0,83.3,17.2,2.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2022-05-15,23.5,85.6,5.7,13.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2022-05-15,26.1,70.0,17.0,2.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2022-05-15,27.6,95.6,1.7,19.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2022-05-15,27.5,92.3,23.8,22.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2022-05-15,24.3,77.8,60.6,7.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2022-05-15,22.8,56.2,66.8,18.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2022-05-15,28.4,87.0,8.0,13.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2022-05-15,26.6,82.5,1.3,22.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2022-05-15,26.3,70.0,15.2,5.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2022-05-15,25.0,93.8,10.7,9.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2022-05-15,29.8,64.1,2.5,4.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2022-05-15,26.0,97.6,1.3,5.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2022-06-15,29.2,80.0,103.5,16.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2022-06-15,31.7,82.5,58.8,18.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2022-06-15,30.5,69.9,57.5,5.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2022-06-15,29.5,66.2,58.2,7.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2022-06-15,33.5,69.2,59.8,21.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2022-06-15,30.3,87.9,96.6,7.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2022-06-15,29.7,94.1,116.6,15.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2022-06-15,35.3,78.8,57.4,16.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2022-06-15,28.9,60.8,48.5,17.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2022-06-15,30.1,58.2,88.2,11.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2022-06-15,28.3,64.6,85.7,19.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2022-06-15,30.6,87.7,91.2,13.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2022-06-15,35.4,94.9,57.2,14.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2022-06-15,28.6,86.7,2.0,13.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2022-06-15,24.7,94.6,66.9,12.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2022-07-15,35.3,74.4,14.1,7.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2022-07-15,27.0,55.0,58.2,19.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2022-07-15,26.4,56.4,27.7,5.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2022-07-15,30.3,62.2,83.1,9.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2022-07-15,31.1,72.7,176.0,7.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2022-07-15,33.4,76.5,59.4,21.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2022-07-15,26.1,64.6,64.3,7.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2022-07-15,32.5,80.0,142.7,16.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2022-07-15,25.7,95.1,53.1,14.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2022-07-15,29.4,68.0,14.6,24.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2022-07-15,29.4,94.0,207.9,8.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2022-07-15,28.6,78.5,46.9,13.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2022-07-15,32.7,72.6,66.5,9.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2022-07-15,30.2,60.5,6.5,21.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2022-07-15,28.1,64.8,528.3,14.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2022-08-15,30.8,68.6,33.6,17.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2022-08-15,31.1,57.8,7.7,15.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2022-08-15,31.5,91.5,14.1,16.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2022-08-15,34.0,74.0,3.1,20.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2022-08-15,32.9,55.5,30.4,22.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2022-08-15,30.9,61.5,17.7,17.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2022-08-15,30.2,80.8,115.3,13.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2022-08-15,34.2,75.5,32.6,7.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2022-08-15,34.2,70.1,35.2,2.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2022-08-15,26.0,82.7,34.2,19.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2022-08-15,27.3,85.6,24.0,12.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2022-08-15,28.6,65.6,4.5,7.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2022-08-15,27.3,72.8,9.6,21.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2022-08-15,30.3,63.7,25.3,2.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2022-08-15,33.9,95.9,1.6,19.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2022-09-15,30.6,94.0,300.8,14.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2022-09-15,33.7,91.5,15.1,16.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2022-09-15,30.2,79.6,28.5,19.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2022-09-15,28.7,86.4,176.9,12.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2022-09-15,31.8,68.4,48.9,18.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2022-09-15,34.6,62.5,15.6,12.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2022-09-15,29.4,86.6,26.5,21.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2022-09-15,31.9,91.6,12.0,16.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2022-09-15,28.2,66.1,88.5,24.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2022-09-15,30.9,58.8,83.5,9.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2022-09-15,29.4,75.4,117.6,8.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2022-09-15,26.7,91.4,44.9,21.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2022-09-15,34.7,96.0,222.2,4.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2022-09-15,32.5,76.0,9.8,5.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2022-09-15,29.8,57.0,22.5,5.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2022-10-15,24.7,72.8,5.7,8.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2022-10-15,26.3,81.4,8.0,17.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2022-10-15,20.3,55.6,11.6,12.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2022-10-15,26.5,89.8,1.8,14.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2022-10-15,23.6,55.9,14.6,9.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2022-10-15,23.6,59.3,4.4,23.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2022-10-15,26.7,80.9,19.6,8.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2022-10-15,26.9,82.2,9.9,24.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2022-10-15,24.6,74.1,8.6,5.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2022-10-15,21.8,97.5,0.5,12.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2022-10-15,29.6,68.9,17.0,24.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2022-10-15,28.0,60.6,1.6,23.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2022-10-15,26.5,76.7,5.2,11.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2022-10-15,27.4,76.6,19.8,8.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2022-10-15,25.8,92.0,17.5,8.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2022-11-15,18.2,71.8,40.2,24.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2022-11-15,24.5,68.0,2.1,11.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2022-11-15,28.2,84.2,9.2,17.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2022-11-15,26.9,70.3,9.0,18.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2022-11-15,23.7,70.5,29.1,15.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2022-11-15,27.5,93.7,7.5,2.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2022-11-15,22.3,60.3,4.6,19.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2022-11-15,26.2,89.7,9.3,16.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2022-11-15,24.2,85.7,35.4,5.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2022-11-15,27.1,77.9,9.6,16.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2022-11-15,25.9,94.9,3.2,2.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2022-11-15,21.8,65.3,5.9,2.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2022-11-15,24.3,63.3,7.9,10.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2022-11-15,19.5,69.1,1.3,2.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2022-11-15,22.5,87.5,52.5,14.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2022-12-15,20.1,88.3,36.0,21.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2022-12-15,22.4,73.7,11.2,20.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2022-12-15,24.6,95.0,3.7,24.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2022-12-15,22.8,59.0,9.1,2.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2022-12-15,21.2,89.4,28.6,21.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2022-12-15,19.6,66.9,6.6,3.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2022-12-15,24.7,66.4,12.4,11.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2022-12-15,22.2,66.6,4.8,11.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2022-12-15,23.7,76.6,5.6,7.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2022-12-15,21.9,61.5,18.6,15.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2022-12-15,23.3,90.4,1.8,24.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2022-12-15,20.9,96.6,50.0,5.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2022-12-15,22.7,62.3,33.3,15.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2022-12-15,21.7,95.0,6.1,15.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2022-12-15,19.8,57.5,20.2,20.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-01-15,20.9,77.0,8.5,17.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-01-15,19.5,95.3,24.7,6.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-01-15,23.0,80.3,2.0,12.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-01-15,20.4,59.5,14.1,13.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-01-15,23.8,58.8,3.6,23.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-01-15,19.8,68.5,11.8,12.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-01-15,21.1,63.2,15.7,7.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-01-15,23.4,57.9,0.3,17.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-01-15,28.4,83.2,1.3,23.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-01-15,16.8,92.7,1.5,9.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-01-15,28.0,78.1,8.7,3.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-01-15,19.0,65.9,11.5,6.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-01-15,21.5,82.0,31.0,9.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-01-15,20.4,88.2,3.2,15.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-01-15,25.2,77.4,62.2,20.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-02-15,23.8,73.5,11.3,24.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-02-15,25.9,59.0,12.8,4.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-02-15,22.0,76.8,41.0,22.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-02-15,22.3,81.3,6.0,21.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-02-15,18.7,56.6,72.6,7.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-02-15,28.6,82.9,6.8,6.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-02-15,18.1,85.3,2.3,4.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-02-15,21.9,87.9,7.1,8.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-02-15,25.7,85.5,7.1,9.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-02-15,23.5,56.7,27.2,3.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-02-15,21.8,86.4,34.6,19.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-02-15,24.0,75.9,8.0,9.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-02-15,23.0,73.5,26.9,22.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-02-15,14.9,58.4,18.4,6.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-02-15,23.4,67.4,1.0,19.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-03-15,22.5,94.5,0.2,3.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-03-15,29.9,58.5,11.5,24.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-03-15,24.2,63.5,5.6,13.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-03-15,31.7,71.2,14.4,5.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-03-15,29.4,84.7,35.9,10.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-03-15,30.9,58.0,2.7,3.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-03-15,31.6,67.4,32.8,3.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-03-15,35.7,90.9,1.8,2.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-03-15,26.5,91.7,3.3,14.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-03-15,29.1,89.2,14.7,13.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-03-15,31.9,61.5,22.6,3.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-03-15,32.1,93.1,18.8,17.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-03-15,27.1,73.0,3.0,14.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-03-15,29.3,69.1,16.0,7.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-03-15,20.8,61.4,74.1,15.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-04-15,28.5,84.8,51.2,7.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-04-15,28.8,55.4,1.6,19.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-04-15,36.3,56.9,2.6,3.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-04-15,32.4,87.5,13.9,2.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-04-15,30.4,97.6,6.4,6.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-04-15,32.5,78.9,15.4,20.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-04-15,27.9,93.4,19.7,7.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-04-15,28.5,67.8,9.7,23.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-04-15,32.7,96.9,13.9,14.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-04-15,35.6,59.6,3.8,14.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-04-15,25.4,95.1,1.3,6.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-04-15,27.7,59.2,10.9,18.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-04-15,29.5,84.7,16.2,19.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-04-15,27.2,85.9,49.8,9.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-04-15,30.1,96.1,14.2,17.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-05-15,31.4,87.5,19.7,14.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-05-15,25.3,79.6,2.9,11.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-05-15,26.1,80.2,46.7,18.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-05-15,28.8,89.0,39.4,14.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-05-15,25.4,59.4,4.6,14.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-05-15,20.9,84.2,1.0,15.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-05-15,22.9,86.6,24.0,15.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-05-15,25.8,69.6,19.1,21.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-05-15,22.4,77.3,17.2,3.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-05-15,28.3,63.3,6.8,23.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-05-15,27.9,65.1,1.3,9.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-05-15,24.9,71.5,16.6,20.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-05-15,25.1,72.3,0.4,23.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-05-15,28.2,77.5,13.3,6.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-05-15,30.5,76.4,0.7,17.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-06-15,34.3,90.7,35.9,3.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-06-15,33.6,95.3,101.2,16.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-06-15,35.0,73.0,23.8,4.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-06-15,28.2,91.0,44.6,7.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-06-15,29.9,64.3,56.6,15.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-06-15,34.0,81.9,326.9,5.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-06-15,33.0,93.8,287.5,16.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-06-15,25.9,82.5,167.0,2.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-06-15,37.4,80.2,173.6,10.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-06-15,31.7,76.9,18.5,12.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-06-15,36.1,65.7,43.2,10.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-06-15,34.4,62.4,8.7,8.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-06-15,35.3,76.5,68.4,23.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-06-15,30.4,84.8,1.1,8.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-06-15,35.0,56.3,145.6,17.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-07-15,36.6,77.2,49.5,11.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-07-15,30.2,59.3,146.7,24.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-07-15,32.4,79.0,178.5,21.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-07-15,33.7,81.7,72.2,21.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-07-15,31.4,91.0,7.9,6.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-07-15,31.8,74.1,30.3,5.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-07-15,35.4,72.3,118.0,22.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-07-15,31.5,60.3,21.4,23.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-07-15,27.1,72.5,134.6,23.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-07-15,33.2,83.7,10.0,19.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-07-15,30.5,61.2,166.4,7.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-07-15,33.5,70.1,160.0,20.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-07-15,25.7,88.2,34.6,13.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-07-15,34.5,92.0,136.0,22.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-07-15,32.1,96.3,22.1,23.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-08-15,29.2,73.2,77.7,9.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-08-15,33.4,65.4,1.4,13.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-08-15,32.5,82.1,21.8,11.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-08-15,29.1,64.0,81.7,6.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-08-15,34.9,87.7,29.9,22.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-08-15,36.2,89.3,25.7,21.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-08-15,38.5,73.1,195.2,19.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-08-15,29.5,94.9,14.4,15.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-08-15,35.1,64.7,31.6,11.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-08-15,32.6,65.6,86.1,20.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-08-15,31.4,58.0,40.7,12.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-08-15,34.5,74.2,50.1,12.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-08-15,30.0,76.5,109.4,20.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-08-15,37.0,69.7,96.1,21.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-08-15,32.6,80.1,13.9,19.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-09-15,36.4,83.9,28.0,13.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-09-15,29.0,71.4,121.5,24.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-09-15,35.6,56.4,136.4,22.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-09-15,30.2,77.9,19.9,20.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-09-15,29.1,75.1,159.9,7.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-09-15,30.5,82.6,45.4,7.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-09-15,26.3,92.0,12.0,13.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-09-15,30.2,55.5,70.5,13.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-09-15,33.3,70.3,53.2,5.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-09-15,27.7,88.7,19.8,11.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-09-15,31.2,55.1,35.9,14.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-09-15,36.3,66.7,100.6,6.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-09-15,33.1,85.4,7.6,4.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-09-15,33.4,62.5,151.0,10.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-09-15,29.9,63.9,24.9,13.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-10-15,25.3,64.7,17.6,21.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-10-15,22.9,92.9,45.8,22.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-10-15,28.9,84.0,21.5,17.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-10-15,23.4,59.3,26.0,3.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-10-15,29.6,74.1,21.4,21.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-10-15,17.4,62.0,7.1,22.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-10-15,28.1,87.4,22.4,16.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-10-15,26.2,66.2,2.4,4.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-10-15,22.7,82.4,6.0,7.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-10-15,26.5,84.5,11.3,23.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-10-15,25.5,90.9,6.2,19.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-10-15,22.1,91.4,18.6,16.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-10-15,24.8,84.2,8.7,25.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-10-15,30.2,57.6,15.4,4.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-10-15,20.7,69.1,11.8,6.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-11-15,24.6,56.9,0.6,2.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-11-15,21.1,67.1,26.8,12.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-11-15,27.9,67.4,11.8,3.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-11-15,23.9,97.2,6.7,12.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-11-15,24.4,89.9,27.9,7.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-11-15,28.5,74.9,4.8,17.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-11-15,25.3,82.9,26.3,10.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-11-15,27.7,88.8,18.3,12.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-11-15,30.5,64.0,0.9,7.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-11-15,27.2,88.0,5.7,10.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-11-15,24.3,90.0,9.9,19.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-11-15,23.6,83.4,13.3,19.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-11-15,24.3,72.8,18.0,9.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-11-15,24.1,72.8,0.4,11.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-11-15,23.1,95.0,0.5,16.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2023-12-15,16.3,55.9,16.0,4.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2023-12-15,20.1,66.8,9.4,14.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2023-12-15,22.0,62.0,1.2,14.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2023-12-15,24.3,78.6,2.8,2.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2023-12-15,24.0,59.7,0.1,24.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2023-12-15,27.8,81.2,30.8,4.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2023-12-15,24.9,63.8,20.6,11.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2023-12-15,21.7,95.0,6.5,24.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2023-12-15,22.2,82.9,43.9,3.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2023-12-15,24.2,79.4,49.1,5.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2023-12-15,20.1,84.0,20.9,5.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2023-12-15,26.3,91.7,1.4,18.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2023-12-15,26.7,55.3,2.3,17.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2023-12-15,19.3,80.4,11.1,15.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2023-12-15,31.2,85.0,13.4,6.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2024-01-15,26.6,92.9,4.3,12.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2024-01-15,20.0,58.7,3.1,2.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2024-01-15,15.3,64.6,48.0,5.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2024-01-15,23.2,73.0,5.4,20.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2024-01-15,25.4,92.6,0.7,19.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2024-01-15,22.4,94.3,20.1,9.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2024-01-15,23.3,55.5,7.8,23.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2024-01-15,20.0,96.7,2.2,15.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2024-01-15,22.2,78.3,5.3,8.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2024-01-15,17.8,62.9,15.1,17.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2024-01-15,22.1,95.0,7.2,20.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2024-01-15,23.6,85.5,22.2,22.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2024-01-15,15.3,67.0,3.1,15.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2024-01-15,27.5,65.4,1.8,14.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2024-01-15,22.7,81.2,61.5,20.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2024-02-15,24.7,78.6,8.1,12.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2024-02-15,21.1,64.0,15.1,4.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2024-02-15,25.2,80.5,9.7,19.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2024-02-15,26.3,88.3,34.7,4.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2024-02-15,25.8,87.3,16.6,22.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2024-02-15,22.7,85.0,1.9,18.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2024-02-15,25.5,58.9,1.4,7.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2024-02-15,21.0,86.9,6.5,15.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2024-02-15,23.6,61.1,11.9,21.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2024-02-15,18.2,71.3,20.5,3.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2024-02-15,22.1,64.9,11.3,2.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2024-02-15,25.1,82.3,21.3,23.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2024-02-15,22.4,74.2,56.8,24.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2024-02-15,19.6,82.6,11.2,7.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2024-02-15,21.7,59.2,13.4,20.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2024-03-15,24.0,76.3,10.3,5.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2024-03-15,32.8,66.6,10.4,12.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2024-03-15,32.9,93.0,19.4,12.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2024-03-15,25.7,62.8,38.7,12.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2024-03-15,27.0,96.5,13.1,18.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2024-03-15,23.4,94.0,10.8,16.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2024-03-15,31.2,66.5,3.3,4.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2024-03-15,26.9,88.6,12.3,9.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2024-03-15,26.3,74.5,4.7,23.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2024-03-15,21.9,96.5,23.2,3.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2024-03-15,25.7,71.8,10.4,5.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2024-03-15,30.2,63.4,20.3,19.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2024-03-15,27.7,84.1,7.7,16.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2024-03-15,31.3,95.3,39.4,7.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2024-03-15,25.5,83.2,8.2,16.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2024-04-15,25.3,84.0,11.9,8.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2024-04-15,29.5,69.3,5.4,12.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2024-04-15,31.0,63.3,13.4,5.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2024-04-15,26.6,95.6,14.2,22.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2024-04-15,26.0,56.8,20.2,19.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2024-04-15,35.4,57.4,16.7,10.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2024-04-15,28.8,62.4,7.6,21.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2024-04-15,28.6,86.6,11.1,21.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2024-04-15,25.4,55.0,50.9,10.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2024-04-15,31.1,63.0,4.0,3.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2024-04-15,26.4,94.4,1.7,24.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2024-04-15,25.3,61.1,19.6,15.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2024-04-15,26.0,59.1,2.2,3.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2024-04-15,24.6,97.4,47.7,18.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2024-04-15,29.8,84.2,0.5,21.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2024-05-15,31.2,55.2,7.5,23.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2024-05-15,28.4,76.1,4.1,3.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2024-05-15,31.6,86.3,12.9,5.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2024-05-15,30.2,63.4,0.9,14.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2024-05-15,24.3,82.9,18.6,14.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2024-05-15,29.6,61.6,25.1,19.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2024-05-15,29.2,94.4,19.1,23.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2024-05-15,26.0,55.2,2.1,4.5,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2024-05-15,24.6,70.1,12.1,20.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2024-05-15,33.9,61.3,23.5,10.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2024-05-15,27.3,67.1,3.0,8.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2024-05-15,30.5,87.7,37.2,5.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2024-05-15,28.8,84.1,0.4,16.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2024-05-15,26.2,73.9,3.5,13.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2024-05-15,23.6,62.1,7.5,23.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bangalore Urban,Karnataka,2024-06-15,33.7,70.3,35.7,22.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Mumbai,Maharashtra,2024-06-15,29.4,94.5,141.1,4.6,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Delhi,Delhi,2024-06-15,35.2,69.9,34.3,22.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chennai,Tamil Nadu,2024-06-15,34.3,96.8,22.0,8.2,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kolkata,West Bengal,2024-06-15,33.9,56.6,166.3,4.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Hyderabad,Telangana,2024-06-15,29.9,79.3,4.1,3.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Pune,Maharashtra,2024-06-15,29.1,58.1,49.4,9.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Ahmedabad,Gujarat,2024-06-15,27.7,63.1,8.4,23.9,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Jaipur,Rajasthan,2024-06-15,31.7,96.3,38.5,16.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Lucknow,Uttar Pradesh,2024-06-15,35.1,85.3,43.6,13.1,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Patna,Bihar,2024-06-15,31.1,68.9,0.5,2.8,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Guwahati,Assam,2024-06-15,33.0,59.1,21.0,16.7,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Kochi,Kerala,2024-06-15,31.8,73.1,5.4,12.0,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Bhopal,Madhya Pradesh,2024-06-15,33.4,86.0,91.0,13.3,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
+Chandigarh,Chandigarh,2024-06-15,35.0,96.6,69.1,13.4,PLACEHOLDER DATA — Replace with real public datasets. See README.md for recommended data sources.
