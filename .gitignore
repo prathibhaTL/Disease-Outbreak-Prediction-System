@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Frontend build outputs
+dist/
+dist-ssr/
+build/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+!backend/.env.example
+*.pem
+*.key
+
+# Runtime uploads & generated cache files
+backend/uploads/
+data/surveillance_cache.json
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Coverage & test artifacts
+coverage/
+.coverage
+htmlcov/
+
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
